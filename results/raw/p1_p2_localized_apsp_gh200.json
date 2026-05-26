@@ -1,0 +1,207 @@
+{
+  "git_commit": "unknown",
+  "graph": "data/manhattan.hilbert.bin",
+  "hardware": {
+    "hostname": "192-222-57-64",
+    "os": "Linux-6.8.0-1046-nvidia-64k-aarch64-with-glibc2.35",
+    "cpu": "aarch64",
+    "python": "3.10.12",
+    "torch": "2.7.0",
+    "device": "cuda",
+    "gpu": "NVIDIA GH200 480GB",
+    "gpu_memory_gb": 101.5,
+    "gpu_free_gb_at_start": 100.9
+  },
+  "command": "scripts/run_gh200_p1_p2_validation.py --graph data/manhattan.hilbert.bin --device cuda --skip-p1 --skip-p2 --p2-localized-cells 1,2,3 --p2-localized-seeds 42,43,44 --p2-k 100 --p2-m 100 --output results/p1_p2_localized_apsp_gh200.json",
+  "p2_localized": [
+    {
+      "n_cells_targeted": 1,
+      "cells_actually_dirty": 1,
+      "dirty_cell_ids": [
+        140
+      ],
+      "total_cells": 318,
+      "seed": 42,
+      "changed_edges": 1052,
+      "K": 100,
+      "M": 100,
+      "full_refresh_ms": 17258.13,
+      "partial_refresh_ms": 101.63,
+      "strict_partial_refresh_ms": 1239.15,
+      "partial_speedup_vs_full": 169.82,
+      "strict_speedup_vs_full": 13.93,
+      "matrix_max_abs_diff_partial_vs_full_km": 0.0,
+      "matrix_max_abs_diff_strict_vs_full_km": 0.0,
+      "matrix_max_rel_err_partial_vs_full": 0.0
+    },
+    {
+      "n_cells_targeted": 1,
+      "cells_actually_dirty": 1,
+      "dirty_cell_ids": [
+        219
+      ],
+      "total_cells": 318,
+      "seed": 43,
+      "changed_edges": 1064,
+      "K": 100,
+      "M": 100,
+      "full_refresh_ms": 17357.89,
+      "partial_refresh_ms": 82.15,
+      "strict_partial_refresh_ms": 1222.97,
+      "partial_speedup_vs_full": 211.3,
+      "strict_speedup_vs_full": 14.19,
+      "matrix_max_abs_diff_partial_vs_full_km": 1.508592128753662,
+      "matrix_max_abs_diff_strict_vs_full_km": 0.0,
+      "matrix_max_rel_err_partial_vs_full": 0.25115084648132324
+    },
+    {
+      "n_cells_targeted": 1,
+      "cells_actually_dirty": 1,
+      "dirty_cell_ids": [
+        6
+      ],
+      "total_cells": 318,
+      "seed": 44,
+      "changed_edges": 1028,
+      "K": 100,
+      "M": 100,
+      "full_refresh_ms": 17405.02,
+      "partial_refresh_ms": 94.65,
+      "strict_partial_refresh_ms": 1291.51,
+      "partial_speedup_vs_full": 183.89,
+      "strict_speedup_vs_full": 13.48,
+      "matrix_max_abs_diff_partial_vs_full_km": 0.16035842895507812,
+      "matrix_max_abs_diff_strict_vs_full_km": 0.0,
+      "matrix_max_rel_err_partial_vs_full": 0.014080272056162357
+    },
+    {
+      "n_cells_targeted": 2,
+      "cells_actually_dirty": 2,
+      "dirty_cell_ids": [
+        9,
+        140
+      ],
+      "total_cells": 318,
+      "seed": 42,
+      "changed_edges": 2118,
+      "K": 100,
+      "M": 100,
+      "full_refresh_ms": 17384.26,
+      "partial_refresh_ms": 175.92,
+      "strict_partial_refresh_ms": 1309.54,
+      "partial_speedup_vs_full": 98.82,
+      "strict_speedup_vs_full": 13.28,
+      "matrix_max_abs_diff_partial_vs_full_km": 0.8597373962402344,
+      "matrix_max_abs_diff_strict_vs_full_km": 0.0,
+      "matrix_max_rel_err_partial_vs_full": 0.19564373791217804
+    },
+    {
+      "n_cells_targeted": 2,
+      "cells_actually_dirty": 2,
+      "dirty_cell_ids": [
+        219,
+        239
+      ],
+      "total_cells": 318,
+      "seed": 43,
+      "changed_edges": 2034,
+      "K": 100,
+      "M": 100,
+      "full_refresh_ms": 17364.17,
+      "partial_refresh_ms": 194.64,
+      "strict_partial_refresh_ms": 1330.53,
+      "partial_speedup_vs_full": 89.21,
+      "strict_speedup_vs_full": 13.05,
+      "matrix_max_abs_diff_partial_vs_full_km": 1.6619484424591064,
+      "matrix_max_abs_diff_strict_vs_full_km": 0.0,
+      "matrix_max_rel_err_partial_vs_full": 0.5328285098075867
+    },
+    {
+      "n_cells_targeted": 2,
+      "cells_actually_dirty": 2,
+      "dirty_cell_ids": [
+        4,
+        135
+      ],
+      "total_cells": 318,
+      "seed": 44,
+      "changed_edges": 2208,
+      "K": 100,
+      "M": 100,
+      "full_refresh_ms": 17335.82,
+      "partial_refresh_ms": 138.08,
+      "strict_partial_refresh_ms": 1275.53,
+      "partial_speedup_vs_full": 125.55,
+      "strict_speedup_vs_full": 13.59,
+      "matrix_max_abs_diff_partial_vs_full_km": 1.2923386096954346,
+      "matrix_max_abs_diff_strict_vs_full_km": 0.0,
+      "matrix_max_rel_err_partial_vs_full": 0.30830034613609314
+    },
+    {
+      "n_cells_targeted": 3,
+      "cells_actually_dirty": 3,
+      "dirty_cell_ids": [
+        10,
+        140,
+        255
+      ],
+      "total_cells": 318,
+      "seed": 42,
+      "changed_edges": 3034,
+      "K": 100,
+      "M": 100,
+      "full_refresh_ms": 17370.07,
+      "partial_refresh_ms": 324.97,
+      "strict_partial_refresh_ms": 1512.5,
+      "partial_speedup_vs_full": 53.45,
+      "strict_speedup_vs_full": 11.48,
+      "matrix_max_abs_diff_partial_vs_full_km": 1.3676352500915527,
+      "matrix_max_abs_diff_strict_vs_full_km": 0.0,
+      "matrix_max_rel_err_partial_vs_full": 0.23986531794071198
+    },
+    {
+      "n_cells_targeted": 3,
+      "cells_actually_dirty": 3,
+      "dirty_cell_ids": [
+        191,
+        218,
+        244
+      ],
+      "total_cells": 318,
+      "seed": 43,
+      "changed_edges": 3500,
+      "K": 100,
+      "M": 100,
+      "full_refresh_ms": 17349.41,
+      "partial_refresh_ms": 215.8,
+      "strict_partial_refresh_ms": 1339.73,
+      "partial_speedup_vs_full": 80.39,
+      "strict_speedup_vs_full": 12.95,
+      "matrix_max_abs_diff_partial_vs_full_km": 1.4235811233520508,
+      "matrix_max_abs_diff_strict_vs_full_km": 0.0,
+      "matrix_max_rel_err_partial_vs_full": 0.45530879497528076
+    },
+    {
+      "n_cells_targeted": 3,
+      "cells_actually_dirty": 3,
+      "dirty_cell_ids": [
+        32,
+        135,
+        241
+      ],
+      "total_cells": 318,
+      "seed": 44,
+      "changed_edges": 3320,
+      "K": 100,
+      "M": 100,
+      "full_refresh_ms": 17389.72,
+      "partial_refresh_ms": 195.33,
+      "strict_partial_refresh_ms": 1322.18,
+      "partial_speedup_vs_full": 89.03,
+      "strict_speedup_vs_full": 13.15,
+      "matrix_max_abs_diff_partial_vs_full_km": 1.1566743850708008,
+      "matrix_max_abs_diff_strict_vs_full_km": 0.0,
+      "matrix_max_rel_err_partial_vs_full": 0.46297815442085266
+    }
+  ]
+}

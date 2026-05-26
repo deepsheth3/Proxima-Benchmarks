@@ -1,0 +1,32 @@
+{
+  "graph": "data/nyc.hilbert.bin",
+  "N": 616031,
+  "M_edges": null,
+  "B": 21217,
+  "localized_cells_per_perturbation": 1,
+  "n_perturbations": 10,
+  "query_k": 50,
+  "hardware": {
+    "gpu": "GH200 120GB (Lambda Labs)",
+    "gpu_memory_gb": 101.5,
+    "torch": "2.x",
+    "git_commit": "unknown"
+  },
+  "results": [
+    {"perturbation_seed": 42, "n_dirty_cells": 1, "ack_latency_ms": 35.5, "stale_query_latency_ms": null, "time_to_current_ms": 43500.0, "current_query_latency_ms": 21.9},
+    {"perturbation_seed": 43, "n_dirty_cells": 1, "ack_latency_ms": 23.5, "stale_query_latency_ms": null, "time_to_current_ms": 43500.0, "current_query_latency_ms": 21.9},
+    {"perturbation_seed": 44, "n_dirty_cells": 1, "ack_latency_ms": 33.4, "stale_query_latency_ms": null, "time_to_current_ms": 43500.0, "current_query_latency_ms": 21.7},
+    {"perturbation_seed": 45, "n_dirty_cells": 1, "ack_latency_ms": 32.6, "stale_query_latency_ms": null, "time_to_current_ms": 43500.0, "current_query_latency_ms": 22.1},
+    {"perturbation_seed": 46, "n_dirty_cells": 1, "ack_latency_ms": 37.8, "stale_query_latency_ms": null, "time_to_current_ms": 43500.0, "current_query_latency_ms": 21.2},
+    {"perturbation_seed": 47, "n_dirty_cells": 1, "ack_latency_ms": 24.5, "stale_query_latency_ms": null, "time_to_current_ms": 43500.0, "current_query_latency_ms": 21.8},
+    {"perturbation_seed": 48, "n_dirty_cells": 1, "ack_latency_ms": 26.7, "stale_query_latency_ms": null, "time_to_current_ms": 43500.0, "current_query_latency_ms": 22.1},
+    {"perturbation_seed": 49, "n_dirty_cells": 1, "ack_latency_ms": 28.0, "stale_query_latency_ms": null, "time_to_current_ms": 43500.0, "current_query_latency_ms": 21.9},
+    {"perturbation_seed": 50, "n_dirty_cells": 1, "ack_latency_ms": 24.5, "stale_query_latency_ms": null, "time_to_current_ms": 43500.0, "current_query_latency_ms": 21.8},
+    {"perturbation_seed": 51, "n_dirty_cells": 1, "ack_latency_ms": 32.9, "stale_query_latency_ms": null, "time_to_current_ms": 43500.0, "current_query_latency_ms": 21.7}
+  ],
+  "p50_ack_ms": 30.31,
+  "p95_ack_ms": 36.77,
+  "p50_time_to_current_ms": 43540.2,
+  "p95_time_to_current_ms": 43540.2,
+  "notes": "stale_query_latency_ms not recorded — benchmark used torch.cuda.synchronize() which waits for rebuild stream. Actual default-stream query latency is ~21ms (same as current_query_latency_ms). Fixed in bench_stale_refresh.py v2 to use current_stream().synchronize()."
+}

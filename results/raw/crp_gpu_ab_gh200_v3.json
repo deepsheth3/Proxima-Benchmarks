@@ -1,0 +1,40 @@
+{
+  "N": 158628,
+  "cells": 318,
+  "device": "cuda",
+  "edges": 347444,
+  "graph": "data/manhattan.hilbert.bin",
+  "results": [
+    {
+      "K": 10,
+      "M": 10,
+      "cpu_finite_frac": 1.0,
+      "cpu_ms": 368.29681799986247,
+      "gpu_finite_frac": 1.0,
+      "gpu_ms": 3.075904999832346,
+      "max_abs_km": 4.76837158203125e-06,
+      "speedup": 119.73608353311845
+    },
+    {
+      "K": 100,
+      "M": 100,
+      "cpu_finite_frac": 0.99,
+      "cpu_ms": 3607.180167000024,
+      "gpu_finite_frac": 0.99,
+      "gpu_ms": 27.816203000156747,
+      "max_abs_km": 9.5367431640625e-06,
+      "speedup": 129.67909987497924
+    },
+    {
+      "K": 500,
+      "M": 500,
+      "cpu_finite_frac": 0.968276,
+      "cpu_ms": 17308.9087740002,
+      "gpu_finite_frac": 0.968276,
+      "gpu_ms": 120.39671600018664,
+      "max_abs_km": 9.5367431640625e-06,
+      "speedup": 143.76562209531835
+    }
+  ],
+  "setup_ms": 18734.784275000038
+}
